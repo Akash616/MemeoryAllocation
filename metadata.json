@@ -1,0 +1,6 @@
+{
+  "name": "C Pointer & Memory Lab",
+  "description": "An interactive learning lab for C pointer memory allocation (malloc, calloc, realloc, free) featuring visual stack/heap models, step-by-step code execution, and an automated memory leak debugger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
